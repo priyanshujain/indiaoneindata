@@ -1,0 +1,101 @@
+{
+  "currency": "INR",
+  "data": {
+    "restaurants": [
+      {
+        "meal_inexpensive_restaurant": 458.33,
+        "meal_for_2_mid_range_restaurant_three_course": 1712.5,
+        "mcmeal_at_mcdonalds_or_equivalent_combo_meal": 420.68
+      }
+    ],
+    "drinks_and_coffee": [
+      {
+        "domestic_beer_05_liter_draught": 240.73,
+        "imported_beer_033_liter_bottle": 377.81,
+        "coke_pepsi_033_liter_bottle": 41.59,
+        "water_033_liter_bottle": 14.52,
+        "cappuccino_regular": 180.53
+      }
+    ],
+    "markets_dairy_and_produce": [
+      {
+        "milk_regular_1_liter": 64.49,
+        "loaf_of_fresh_white_bread_500g": 48.21,
+        "eggs_regular_12": 89.21,
+        "water_15_liter_bottle": 30.0,
+        "domestic_beer_05_liter_bottle": 186.86,
+        "imported_beer_033_liter_bottle": 317.5
+      }
+    ],
+    "markets_fruits_and_vegetables": [
+      {
+        "apples_1kg": 209.88,
+        "oranges_1kg": 103.6,
+        "potato_1kg": 43.4,
+        "lettuce_1_head": 55.27,
+        "rice_white_1kg": 65.47,
+        "tomato_1kg": 54.83,
+        "banana_1kg": 64.88,
+        "onion_1kg": 42.6
+      }
+    ],
+    "markets_meat_and_other": [
+      {
+        "local_cheese_1kg": 567.57,
+        "bottle_of_wine_mid_range": 864.81,
+        "cigarettes_20_pack_marlboro": 349.4,
+        "chicken_fillets_1kg": 331.89,
+        "beef_round_1kg_or_equivalent_back_leg_red_meat": 674.17
+      }
+    ],
+    "rent_per_month": [
+      {
+        "apartment_1_bedroom_in_city_centre": 21657.14,
+        "apartment_1_bedroom_outside_of_centre": 15179.57,
+        "apartment_3_bedrooms_in_city_centre": 46885.71,
+        "apartment_3_bedrooms_outside_of_centre": 30000.0
+      }
+    ],
+    "buy_apartment_price": [
+      {
+        "price_per_square_meter_to_buy_apartment_in_city_centre": 167507.57,
+        "price_per_square_meter_to_buy_apartment_outside_of_centre": 98097.37
+      }
+    ],
+    "salaries_and_financing": [
+      {
+        "average_monthly_net_salary_after_tax": 105898.01,
+        "mortgage_interest_rate_in_percentages_percentages_yearly_for_20_years_fixed_rate": 9.19
+      }
+    ],
+    "transportation": [
+      {
+        "one_way_ticket_local_transport": 35.91,
+        "gasoline_1_liter": 106.07,
+        "monthly_pass_regular_price": 966.67
+      }
+    ],
+    "utilities_monthly": [
+      {
+        "basic_electricity_heating_cooling_water_garbage_for_85m2_apartment": 2732.33,
+        "internet_60_mbps_or_more_unlimited_data_cable_adsl": 806.33,
+        "mobile_phone_monthly_plan_with_calls_and_10gb+_data": 346.44
+      }
+    ],
+    "sports_and_leisure": [
+      {
+        "fitness_club_monthly_fee_for_1_adult": 1480.0,
+        "tennis_court_rent_1_hour_on_weekend": 671.43,
+        "cinema_international_release_1_seat": 378.57
+      }
+    ],
+    "clothing_and_shoes": [
+      {
+        "1_pair_of_jeans_levis_501_or_similar": 2746.67,
+        "1_summer_dress_in_a_chain_store_zara_handm_": 2957.89,
+        "1_pair_of_nike_running_shoes_mid_range": 4774.19,
+        "1_pair_of_men_leather_business_shoes": 3412.0
+      }
+    ]
+  }
+}

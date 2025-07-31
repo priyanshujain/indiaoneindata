@@ -1,0 +1,1362 @@
+{
+  "analysis_period": "2011-2024",
+  "city": "Bangalore",
+  "currency": "INR",
+  "data_points": 153,
+  "categories_analyzed": 11,
+  "allocation_weights": {
+    "rent_per_month": 43,
+    "utilities_monthly": 9,
+    "restaurants": 8,
+    "transportation": 8,
+    "drinks_and_coffee": 8,
+    "clothing_and_shoes": 7,
+    "sports_and_leisure": 5,
+    "markets_dairy_and_produce": 4,
+    "monthly_pass": 3,
+    "markets_meat_and_other": 3,
+    "markets_fruits_and_vegetables": 2
+  },
+  "cagr_by_category": [
+    {
+      "category": "clothing_and_shoes",
+      "start_year": 2011,
+      "end_year": 2024,
+      "start_price": 1579.93,
+      "end_price": 2746.92,
+      "cagr": 4.3464194420333335,
+      "total_increase": 73.8633990113486,
+      "weight": 7
+    },
+    {
+      "category": "drinks_and_coffee",
+      "start_year": 2011,
+      "end_year": 2024,
+      "start_price": 58.8,
+      "end_price": 198.78,
+      "cagr": 9.82265805142195,
+      "total_increase": 238.06122448979593,
+      "weight": 8
+    },
+    {
+      "category": "markets_dairy_and_produce",
+      "start_year": 2011,
+      "end_year": 2024,
+      "start_price": 23.4,
+      "end_price": 51.52,
+      "cagr": 6.259105000157605,
+      "total_increase": 120.17094017094018,
+      "weight": 4
+    },
+    {
+      "category": "markets_meat_and_other",
+      "start_year": 2011,
+      "end_year": 2024,
+      "start_price": 148.46,
+      "end_price": 344.69,
+      "cagr": 6.693986069324054,
+      "total_increase": 132.1770173784184,
+      "weight": 3
+    },
+    {
+      "category": "monthly_pass",
+      "start_year": 2011,
+      "end_year": 2024,
+      "start_price": 770.28,
+      "end_price": 1438.46,
+      "cagr": 4.921700473305646,
+      "total_increase": 86.74507971127383,
+      "weight": 3
+    },
+    {
+      "category": "rent_per_month",
+      "start_year": 2011,
+      "end_year": 2024,
+      "start_price": 9407.41,
+      "end_price": 27112.99,
+      "cagr": 8.483104037536581,
+      "total_increase": 188.20886939125648,
+      "weight": 43
+    },
+    {
+      "category": "restaurants",
+      "start_year": 2011,
+      "end_year": 2024,
+      "start_price": 72.2,
+      "end_price": 307.82,
+      "cagr": 11.800320600936676,
+      "total_increase": 326.3434903047091,
+      "weight": 8
+    },
+    {
+      "category": "sports_and_leisure",
+      "start_year": 2011,
+      "end_year": 2024,
+      "start_price": 1189.71,
+      "end_price": 1831.93,
+      "cagr": 3.376207906912776,
+      "total_increase": 53.98122231468173,
+      "weight": 5
+    },
+    {
+      "category": "transportation",
+      "start_year": 2011,
+      "end_year": 2024,
+      "start_price": 71.67,
+      "end_price": 102.72,
+      "cagr": 2.8074130843904976,
+      "total_increase": 43.32356634575136,
+      "weight": 8
+    },
+    {
+      "category": "utilities_monthly",
+      "start_year": 2011,
+      "end_year": 2024,
+      "start_price": 1608.82,
+      "end_price": 3316.56,
+      "cagr": 5.722572779813029,
+      "total_increase": 106.14860581046979,
+      "weight": 9
+    }
+  ],
+  "weighted_average_cagr": 7.335808344731633,
+  "yoy_inflation": [
+    {
+      "year": 2012,
+      "category": "clothing_and_shoes",
+      "yoy_inflation": 49.789547638186505,
+      "weight": 7,
+      "current_price": 2366.57,
+      "previous_price": 1579.93
+    },
+    {
+      "year": 2013,
+      "category": "clothing_and_shoes",
+      "yoy_inflation": -3.5321161005167876,
+      "weight": 7,
+      "current_price": 2282.98,
+      "previous_price": 2366.57
+    },
+    {
+      "year": 2014,
+      "category": "clothing_and_shoes",
+      "yoy_inflation": 7.270322122839447,
+      "weight": 7,
+      "current_price": 2448.96,
+      "previous_price": 2282.98
+    },
+    {
+      "year": 2015,
+      "category": "clothing_and_shoes",
+      "yoy_inflation": -4.227508820070568,
+      "weight": 7,
+      "current_price": 2345.43,
+      "previous_price": 2448.96
+    },
+    {
+      "year": 2016,
+      "category": "clothing_and_shoes",
+      "yoy_inflation": 2.7594087224943937,
+      "weight": 7,
+      "current_price": 2410.15,
+      "previous_price": 2345.43
+    },
+    {
+      "year": 2017,
+      "category": "clothing_and_shoes",
+      "yoy_inflation": 3.5516461631018776,
+      "weight": 7,
+      "current_price": 2495.75,
+      "previous_price": 2410.15
+    },
+    {
+      "year": 2018,
+      "category": "clothing_and_shoes",
+      "yoy_inflation": 0.6158469397976516,
+      "weight": 7,
+      "current_price": 2511.12,
+      "previous_price": 2495.75
+    },
+    {
+      "year": 2019,
+      "category": "clothing_and_shoes",
+      "yoy_inflation": -2.5781324667877197,
+      "weight": 7,
+      "current_price": 2446.38,
+      "previous_price": 2511.12
+    },
+    {
+      "year": 2020,
+      "category": "clothing_and_shoes",
+      "yoy_inflation": -4.422452766945447,
+      "weight": 7,
+      "current_price": 2338.19,
+      "previous_price": 2446.38
+    },
+    {
+      "year": 2021,
+      "category": "clothing_and_shoes",
+      "yoy_inflation": -8.04896094842593,
+      "weight": 7,
+      "current_price": 2149.99,
+      "previous_price": 2338.19
+    },
+    {
+      "year": 2022,
+      "category": "clothing_and_shoes",
+      "yoy_inflation": 14.118205200954446,
+      "weight": 7,
+      "current_price": 2453.53,
+      "previous_price": 2149.99
+    },
+    {
+      "year": 2023,
+      "category": "clothing_and_shoes",
+      "yoy_inflation": 18.095967850403287,
+      "weight": 7,
+      "current_price": 2897.52,
+      "previous_price": 2453.53
+    },
+    {
+      "year": 2024,
+      "category": "clothing_and_shoes",
+      "yoy_inflation": -5.197548248157041,
+      "weight": 7,
+      "current_price": 2746.92,
+      "previous_price": 2897.52
+    },
+    {
+      "year": 2012,
+      "category": "drinks_and_coffee",
+      "yoy_inflation": 2.687074829931982,
+      "weight": 8,
+      "current_price": 60.38,
+      "previous_price": 58.8
+    },
+    {
+      "year": 2013,
+      "category": "drinks_and_coffee",
+      "yoy_inflation": 10.798277575356083,
+      "weight": 8,
+      "current_price": 66.9,
+      "previous_price": 60.38
+    },
+    {
+      "year": 2014,
+      "category": "drinks_and_coffee",
+      "yoy_inflation": 15.470852017937208,
+      "weight": 8,
+      "current_price": 77.25,
+      "previous_price": 66.9
+    },
+    {
+      "year": 2015,
+      "category": "drinks_and_coffee",
+      "yoy_inflation": 13.915857605177994,
+      "weight": 8,
+      "current_price": 88.0,
+      "previous_price": 77.25
+    },
+    {
+      "year": 2016,
+      "category": "drinks_and_coffee",
+      "yoy_inflation": 8.715909090909092,
+      "weight": 8,
+      "current_price": 95.67,
+      "previous_price": 88.0
+    },
+    {
+      "year": 2017,
+      "category": "drinks_and_coffee",
+      "yoy_inflation": 8.372530573847605,
+      "weight": 8,
+      "current_price": 103.68,
+      "previous_price": 95.67
+    },
+    {
+      "year": 2018,
+      "category": "drinks_and_coffee",
+      "yoy_inflation": 17.43827160493827,
+      "weight": 8,
+      "current_price": 121.76,
+      "previous_price": 103.68
+    },
+    {
+      "year": 2019,
+      "category": "drinks_and_coffee",
+      "yoy_inflation": 5.929697766097227,
+      "weight": 8,
+      "current_price": 128.98,
+      "previous_price": 121.76
+    },
+    {
+      "year": 2020,
+      "category": "drinks_and_coffee",
+      "yoy_inflation": 4.295239572026687,
+      "weight": 8,
+      "current_price": 134.52,
+      "previous_price": 128.98
+    },
+    {
+      "year": 2021,
+      "category": "drinks_and_coffee",
+      "yoy_inflation": -2.802557240559032,
+      "weight": 8,
+      "current_price": 130.75,
+      "previous_price": 134.52
+    },
+    {
+      "year": 2022,
+      "category": "drinks_and_coffee",
+      "yoy_inflation": 23.296367112810714,
+      "weight": 8,
+      "current_price": 161.21,
+      "previous_price": 130.75
+    },
+    {
+      "year": 2023,
+      "category": "drinks_and_coffee",
+      "yoy_inflation": 19.738229638359897,
+      "weight": 8,
+      "current_price": 193.03,
+      "previous_price": 161.21
+    },
+    {
+      "year": 2024,
+      "category": "drinks_and_coffee",
+      "yoy_inflation": 2.978811583691654,
+      "weight": 8,
+      "current_price": 198.78,
+      "previous_price": 193.03
+    },
+    {
+      "year": 2012,
+      "category": "markets_dairy_and_produce",
+      "yoy_inflation": 26.324786324786327,
+      "weight": 4,
+      "current_price": 29.56,
+      "previous_price": 23.4
+    },
+    {
+      "year": 2013,
+      "category": "markets_dairy_and_produce",
+      "yoy_inflation": 7.002706359945875,
+      "weight": 4,
+      "current_price": 31.63,
+      "previous_price": 29.56
+    },
+    {
+      "year": 2014,
+      "category": "markets_dairy_and_produce",
+      "yoy_inflation": 10.938981979133748,
+      "weight": 4,
+      "current_price": 35.09,
+      "previous_price": 31.63
+    },
+    {
+      "year": 2015,
+      "category": "markets_dairy_and_produce",
+      "yoy_inflation": 2.7358221715588305,
+      "weight": 4,
+      "current_price": 36.05,
+      "previous_price": 35.09
+    },
+    {
+      "year": 2016,
+      "category": "markets_dairy_and_produce",
+      "yoy_inflation": 6.3800277392510525,
+      "weight": 4,
+      "current_price": 38.35,
+      "previous_price": 36.05
+    },
+    {
+      "year": 2017,
+      "category": "markets_dairy_and_produce",
+      "yoy_inflation": 3.624511082138202,
+      "weight": 4,
+      "current_price": 39.74,
+      "previous_price": 38.35
+    },
+    {
+      "year": 2018,
+      "category": "markets_dairy_and_produce",
+      "yoy_inflation": 4.27780573729239,
+      "weight": 4,
+      "current_price": 41.44,
+      "previous_price": 39.74
+    },
+    {
+      "year": 2019,
+      "category": "markets_dairy_and_produce",
+      "yoy_inflation": 2.002895752895766,
+      "weight": 4,
+      "current_price": 42.27,
+      "previous_price": 41.44
+    },
+    {
+      "year": 2020,
+      "category": "markets_dairy_and_produce",
+      "yoy_inflation": 2.1055121835817205,
+      "weight": 4,
+      "current_price": 43.16,
+      "previous_price": 42.27
+    },
+    {
+      "year": 2021,
+      "category": "markets_dairy_and_produce",
+      "yoy_inflation": 4.425393883225218,
+      "weight": 4,
+      "current_price": 45.07,
+      "previous_price": 43.16
+    },
+    {
+      "year": 2022,
+      "category": "markets_dairy_and_produce",
+      "yoy_inflation": 5.10317284224539,
+      "weight": 4,
+      "current_price": 47.37,
+      "previous_price": 45.07
+    },
+    {
+      "year": 2023,
+      "category": "markets_dairy_and_produce",
+      "yoy_inflation": 5.657589191471395,
+      "weight": 4,
+      "current_price": 50.05,
+      "previous_price": 47.37
+    },
+    {
+      "year": 2024,
+      "category": "markets_dairy_and_produce",
+      "yoy_inflation": 2.937062937062949,
+      "weight": 4,
+      "current_price": 51.52,
+      "previous_price": 50.05
+    },
+    {
+      "year": 2013,
+      "category": "markets_fruits_and_vegetables",
+      "yoy_inflation": 20.691358024691365,
+      "weight": 2,
+      "current_price": 48.88,
+      "previous_price": 40.5
+    },
+    {
+      "year": 2014,
+      "category": "markets_fruits_and_vegetables",
+      "yoy_inflation": 4.909983633387886,
+      "weight": 2,
+      "current_price": 51.28,
+      "previous_price": 48.88
+    },
+    {
+      "year": 2015,
+      "category": "markets_fruits_and_vegetables",
+      "yoy_inflation": 0.7410296411856385,
+      "weight": 2,
+      "current_price": 51.66,
+      "previous_price": 51.28
+    },
+    {
+      "year": 2016,
+      "category": "markets_fruits_and_vegetables",
+      "yoy_inflation": -1.0259388308168682,
+      "weight": 2,
+      "current_price": 51.13,
+      "previous_price": 51.66
+    },
+    {
+      "year": 2017,
+      "category": "markets_fruits_and_vegetables",
+      "yoy_inflation": 5.3393311167611905,
+      "weight": 2,
+      "current_price": 53.86,
+      "previous_price": 51.13
+    },
+    {
+      "year": 2018,
+      "category": "markets_fruits_and_vegetables",
+      "yoy_inflation": 8.132194578536952,
+      "weight": 2,
+      "current_price": 58.24,
+      "previous_price": 53.86
+    },
+    {
+      "year": 2019,
+      "category": "markets_fruits_and_vegetables",
+      "yoy_inflation": -5.820741758241759,
+      "weight": 2,
+      "current_price": 54.85,
+      "previous_price": 58.24
+    },
+    {
+      "year": 2020,
+      "category": "markets_fruits_and_vegetables",
+      "yoy_inflation": 3.773928896991796,
+      "weight": 2,
+      "current_price": 56.92,
+      "previous_price": 54.85
+    },
+    {
+      "year": 2021,
+      "category": "markets_fruits_and_vegetables",
+      "yoy_inflation": 2.7582572030920596,
+      "weight": 2,
+      "current_price": 58.49,
+      "previous_price": 56.92
+    },
+    {
+      "year": 2022,
+      "category": "markets_fruits_and_vegetables",
+      "yoy_inflation": 5.129081894340913,
+      "weight": 2,
+      "current_price": 61.49,
+      "previous_price": 58.49
+    },
+    {
+      "year": 2023,
+      "category": "markets_fruits_and_vegetables",
+      "yoy_inflation": 2.2442673605464227,
+      "weight": 2,
+      "current_price": 62.87,
+      "previous_price": 61.49
+    },
+    {
+      "year": 2024,
+      "category": "markets_fruits_and_vegetables",
+      "yoy_inflation": 9.559408302847142,
+      "weight": 2,
+      "current_price": 68.88,
+      "previous_price": 62.87
+    },
+    {
+      "year": 2012,
+      "category": "markets_meat_and_other",
+      "yoy_inflation": 22.03287080695135,
+      "weight": 3,
+      "current_price": 181.17,
+      "previous_price": 148.46
+    },
+    {
+      "year": 2013,
+      "category": "markets_meat_and_other",
+      "yoy_inflation": 11.591323066732903,
+      "weight": 3,
+      "current_price": 202.17,
+      "previous_price": 181.17
+    },
+    {
+      "year": 2014,
+      "category": "markets_meat_and_other",
+      "yoy_inflation": 5.930652421229663,
+      "weight": 3,
+      "current_price": 214.16,
+      "previous_price": 202.17
+    },
+    {
+      "year": 2015,
+      "category": "markets_meat_and_other",
+      "yoy_inflation": 1.186029137093758,
+      "weight": 3,
+      "current_price": 216.7,
+      "previous_price": 214.16
+    },
+    {
+      "year": 2016,
+      "category": "markets_meat_and_other",
+      "yoy_inflation": 5.329949238578686,
+      "weight": 3,
+      "current_price": 228.25,
+      "previous_price": 216.7
+    },
+    {
+      "year": 2017,
+      "category": "markets_meat_and_other",
+      "yoy_inflation": 8.512595837897045,
+      "weight": 3,
+      "current_price": 247.68,
+      "previous_price": 228.25
+    },
+    {
+      "year": 2018,
+      "category": "markets_meat_and_other",
+      "yoy_inflation": 4.49773901808785,
+      "weight": 3,
+      "current_price": 258.82,
+      "previous_price": 247.68
+    },
+    {
+      "year": 2019,
+      "category": "markets_meat_and_other",
+      "yoy_inflation": -4.65960899466811,
+      "weight": 3,
+      "current_price": 246.76,
+      "previous_price": 258.82
+    },
+    {
+      "year": 2020,
+      "category": "markets_meat_and_other",
+      "yoy_inflation": 7.703841789593123,
+      "weight": 3,
+      "current_price": 265.77,
+      "previous_price": 246.76
+    },
+    {
+      "year": 2021,
+      "category": "markets_meat_and_other",
+      "yoy_inflation": 11.953945140535065,
+      "weight": 3,
+      "current_price": 297.54,
+      "previous_price": 265.77
+    },
+    {
+      "year": 2022,
+      "category": "markets_meat_and_other",
+      "yoy_inflation": 3.2062915910465692,
+      "weight": 3,
+      "current_price": 307.08,
+      "previous_price": 297.54
+    },
+    {
+      "year": 2023,
+      "category": "markets_meat_and_other",
+      "yoy_inflation": 15.080760713820505,
+      "weight": 3,
+      "current_price": 353.39,
+      "previous_price": 307.08
+    },
+    {
+      "year": 2024,
+      "category": "markets_meat_and_other",
+      "yoy_inflation": -2.4618693228444464,
+      "weight": 3,
+      "current_price": 344.69,
+      "previous_price": 353.39
+    },
+    {
+      "year": 2012,
+      "category": "monthly_pass",
+      "yoy_inflation": 34.74710494884978,
+      "weight": 3,
+      "current_price": 1037.93,
+      "previous_price": 770.28
+    },
+    {
+      "year": 2013,
+      "category": "monthly_pass",
+      "yoy_inflation": 8.590174674592685,
+      "weight": 3,
+      "current_price": 1127.09,
+      "previous_price": 1037.93
+    },
+    {
+      "year": 2014,
+      "category": "monthly_pass",
+      "yoy_inflation": 18.121889112670683,
+      "weight": 3,
+      "current_price": 1331.34,
+      "previous_price": 1127.09
+    },
+    {
+      "year": 2015,
+      "category": "monthly_pass",
+      "yoy_inflation": 0.7721543707843206,
+      "weight": 3,
+      "current_price": 1341.62,
+      "previous_price": 1331.34
+    },
+    {
+      "year": 2016,
+      "category": "monthly_pass",
+      "yoy_inflation": 5.469507013908567,
+      "weight": 3,
+      "current_price": 1415.0,
+      "previous_price": 1341.62
+    },
+    {
+      "year": 2017,
+      "category": "monthly_pass",
+      "yoy_inflation": 1.9024734982332208,
+      "weight": 3,
+      "current_price": 1441.92,
+      "previous_price": 1415.0
+    },
+    {
+      "year": 2018,
+      "category": "monthly_pass",
+      "yoy_inflation": 5.960802263648455,
+      "weight": 3,
+      "current_price": 1527.87,
+      "previous_price": 1441.92
+    },
+    {
+      "year": 2019,
+      "category": "monthly_pass",
+      "yoy_inflation": 0.4542271266534493,
+      "weight": 3,
+      "current_price": 1534.81,
+      "previous_price": 1527.87
+    },
+    {
+      "year": 2020,
+      "category": "monthly_pass",
+      "yoy_inflation": 1.6620949824408229,
+      "weight": 3,
+      "current_price": 1560.32,
+      "previous_price": 1534.81
+    },
+    {
+      "year": 2021,
+      "category": "monthly_pass",
+      "yoy_inflation": -16.268457752255944,
+      "weight": 3,
+      "current_price": 1306.48,
+      "previous_price": 1560.32
+    },
+    {
+      "year": 2022,
+      "category": "monthly_pass",
+      "yoy_inflation": 4.516716673810543,
+      "weight": 3,
+      "current_price": 1365.49,
+      "previous_price": 1306.48
+    },
+    {
+      "year": 2023,
+      "category": "monthly_pass",
+      "yoy_inflation": 17.653003683659342,
+      "weight": 3,
+      "current_price": 1606.54,
+      "previous_price": 1365.49
+    },
+    {
+      "year": 2024,
+      "category": "monthly_pass",
+      "yoy_inflation": -10.462235611936206,
+      "weight": 3,
+      "current_price": 1438.46,
+      "previous_price": 1606.54
+    },
+    {
+      "year": 2012,
+      "category": "rent_per_month",
+      "yoy_inflation": 22.556686696976108,
+      "weight": 43,
+      "current_price": 11529.41,
+      "previous_price": 9407.41
+    },
+    {
+      "year": 2013,
+      "category": "rent_per_month",
+      "yoy_inflation": 8.858302376270768,
+      "weight": 43,
+      "current_price": 12550.72,
+      "previous_price": 11529.41
+    },
+    {
+      "year": 2014,
+      "category": "rent_per_month",
+      "yoy_inflation": 8.568193697254028,
+      "weight": 43,
+      "current_price": 13626.09,
+      "previous_price": 12550.72
+    },
+    {
+      "year": 2015,
+      "category": "rent_per_month",
+      "yoy_inflation": 4.41491286201691,
+      "weight": 43,
+      "current_price": 14227.67,
+      "previous_price": 13626.09
+    },
+    {
+      "year": 2016,
+      "category": "rent_per_month",
+      "yoy_inflation": 2.9496748237764865,
+      "weight": 43,
+      "current_price": 14647.34,
+      "previous_price": 14227.67
+    },
+    {
+      "year": 2017,
+      "category": "rent_per_month",
+      "yoy_inflation": 11.200873332632403,
+      "weight": 43,
+      "current_price": 16287.97,
+      "previous_price": 14647.34
+    },
+    {
+      "year": 2018,
+      "category": "rent_per_month",
+      "yoy_inflation": -1.8210986390569173,
+      "weight": 43,
+      "current_price": 15991.35,
+      "previous_price": 16287.97
+    },
+    {
+      "year": 2019,
+      "category": "rent_per_month",
+      "yoy_inflation": 10.324644260803503,
+      "weight": 43,
+      "current_price": 17642.4,
+      "previous_price": 15991.35
+    },
+    {
+      "year": 2020,
+      "category": "rent_per_month",
+      "yoy_inflation": 2.189327982587403,
+      "weight": 43,
+      "current_price": 18028.65,
+      "previous_price": 17642.4
+    },
+    {
+      "year": 2021,
+      "category": "rent_per_month",
+      "yoy_inflation": -3.6921233703022853,
+      "weight": 43,
+      "current_price": 17363.01,
+      "previous_price": 18028.65
+    },
+    {
+      "year": 2022,
+      "category": "rent_per_month",
+      "yoy_inflation": 10.76794864484904,
+      "weight": 43,
+      "current_price": 19232.65,
+      "previous_price": 17363.01
+    },
+    {
+      "year": 2023,
+      "category": "rent_per_month",
+      "yoy_inflation": 30.09715249848564,
+      "weight": 43,
+      "current_price": 25021.13,
+      "previous_price": 19232.65
+    },
+    {
+      "year": 2024,
+      "category": "rent_per_month",
+      "yoy_inflation": 8.360373812054053,
+      "weight": 43,
+      "current_price": 27112.99,
+      "previous_price": 25021.13
+    },
+    {
+      "year": 2012,
+      "category": "restaurants",
+      "yoy_inflation": 38.62880886426593,
+      "weight": 8,
+      "current_price": 100.09,
+      "previous_price": 72.2
+    },
+    {
+      "year": 2013,
+      "category": "restaurants",
+      "yoy_inflation": -1.478669197722054,
+      "weight": 8,
+      "current_price": 98.61,
+      "previous_price": 100.09
+    },
+    {
+      "year": 2014,
+      "category": "restaurants",
+      "yoy_inflation": 23.658858127978906,
+      "weight": 8,
+      "current_price": 121.94,
+      "previous_price": 98.61
+    },
+    {
+      "year": 2015,
+      "category": "restaurants",
+      "yoy_inflation": 0.4428407413482092,
+      "weight": 8,
+      "current_price": 122.48,
+      "previous_price": 121.94
+    },
+    {
+      "year": 2016,
+      "category": "restaurants",
+      "yoy_inflation": 13.063357282821672,
+      "weight": 8,
+      "current_price": 138.48,
+      "previous_price": 122.48
+    },
+    {
+      "year": 2017,
+      "category": "restaurants",
+      "yoy_inflation": 21.071634893125367,
+      "weight": 8,
+      "current_price": 167.66,
+      "previous_price": 138.48
+    },
+    {
+      "year": 2018,
+      "category": "restaurants",
+      "yoy_inflation": 6.4714302755576725,
+      "weight": 8,
+      "current_price": 178.51,
+      "previous_price": 167.66
+    },
+    {
+      "year": 2019,
+      "category": "restaurants",
+      "yoy_inflation": 1.2548316620917648,
+      "weight": 8,
+      "current_price": 180.75,
+      "previous_price": 178.51
+    },
+    {
+      "year": 2020,
+      "category": "restaurants",
+      "yoy_inflation": 23.684647302904565,
+      "weight": 8,
+      "current_price": 223.56,
+      "previous_price": 180.75
+    },
+    {
+      "year": 2021,
+      "category": "restaurants",
+      "yoy_inflation": 6.557523707282161,
+      "weight": 8,
+      "current_price": 238.22,
+      "previous_price": 223.56
+    },
+    {
+      "year": 2022,
+      "category": "restaurants",
+      "yoy_inflation": 9.5374024011418,
+      "weight": 8,
+      "current_price": 260.94,
+      "previous_price": 238.22
+    },
+    {
+      "year": 2023,
+      "category": "restaurants",
+      "yoy_inflation": 27.102015789070293,
+      "weight": 8,
+      "current_price": 331.66,
+      "previous_price": 260.94
+    },
+    {
+      "year": 2024,
+      "category": "restaurants",
+      "yoy_inflation": -7.1880841825966435,
+      "weight": 8,
+      "current_price": 307.82,
+      "previous_price": 331.66
+    },
+    {
+      "year": 2012,
+      "category": "sports_and_leisure",
+      "yoy_inflation": 7.253028048852237,
+      "weight": 5,
+      "current_price": 1276.0,
+      "previous_price": 1189.71
+    },
+    {
+      "year": 2013,
+      "category": "sports_and_leisure",
+      "yoy_inflation": 22.814263322884003,
+      "weight": 5,
+      "current_price": 1567.11,
+      "previous_price": 1276.0
+    },
+    {
+      "year": 2014,
+      "category": "sports_and_leisure",
+      "yoy_inflation": 1.0350262585268442,
+      "weight": 5,
+      "current_price": 1583.33,
+      "previous_price": 1567.11
+    },
+    {
+      "year": 2015,
+      "category": "sports_and_leisure",
+      "yoy_inflation": -4.356009170545624,
+      "weight": 5,
+      "current_price": 1514.36,
+      "previous_price": 1583.33
+    },
+    {
+      "year": 2016,
+      "category": "sports_and_leisure",
+      "yoy_inflation": 6.9006048759872165,
+      "weight": 5,
+      "current_price": 1618.86,
+      "previous_price": 1514.36
+    },
+    {
+      "year": 2017,
+      "category": "sports_and_leisure",
+      "yoy_inflation": 18.539589587734586,
+      "weight": 5,
+      "current_price": 1918.99,
+      "previous_price": 1618.86
+    },
+    {
+      "year": 2018,
+      "category": "sports_and_leisure",
+      "yoy_inflation": -12.397667523019926,
+      "weight": 5,
+      "current_price": 1681.08,
+      "previous_price": 1918.99
+    },
+    {
+      "year": 2019,
+      "category": "sports_and_leisure",
+      "yoy_inflation": 0.7513027339567486,
+      "weight": 5,
+      "current_price": 1693.71,
+      "previous_price": 1681.08
+    },
+    {
+      "year": 2020,
+      "category": "sports_and_leisure",
+      "yoy_inflation": -3.672411451783366,
+      "weight": 5,
+      "current_price": 1631.51,
+      "previous_price": 1693.71
+    },
+    {
+      "year": 2021,
+      "category": "sports_and_leisure",
+      "yoy_inflation": -4.379378612451045,
+      "weight": 5,
+      "current_price": 1560.06,
+      "previous_price": 1631.51
+    },
+    {
+      "year": 2022,
+      "category": "sports_and_leisure",
+      "yoy_inflation": 8.914400728177133,
+      "weight": 5,
+      "current_price": 1699.13,
+      "previous_price": 1560.06
+    },
+    {
+      "year": 2023,
+      "category": "sports_and_leisure",
+      "yoy_inflation": 6.205528711752475,
+      "weight": 5,
+      "current_price": 1804.57,
+      "previous_price": 1699.13
+    },
+    {
+      "year": 2024,
+      "category": "sports_and_leisure",
+      "yoy_inflation": 1.51615066193055,
+      "weight": 5,
+      "current_price": 1831.93,
+      "previous_price": 1804.57
+    },
+    {
+      "year": 2012,
+      "category": "transportation",
+      "yoy_inflation": 7.311287847076872,
+      "weight": 8,
+      "current_price": 76.91,
+      "previous_price": 71.67
+    },
+    {
+      "year": 2013,
+      "category": "transportation",
+      "yoy_inflation": 0.8581458848004117,
+      "weight": 8,
+      "current_price": 77.57,
+      "previous_price": 76.91
+    },
+    {
+      "year": 2014,
+      "category": "transportation",
+      "yoy_inflation": 1.3278329250999115,
+      "weight": 8,
+      "current_price": 78.6,
+      "previous_price": 77.57
+    },
+    {
+      "year": 2015,
+      "category": "transportation",
+      "yoy_inflation": -11.488549618320613,
+      "weight": 8,
+      "current_price": 69.57,
+      "previous_price": 78.6
+    },
+    {
+      "year": 2016,
+      "category": "transportation",
+      "yoy_inflation": -1.6961333908293699,
+      "weight": 8,
+      "current_price": 68.39,
+      "previous_price": 69.57
+    },
+    {
+      "year": 2017,
+      "category": "transportation",
+      "yoy_inflation": 5.936540429887414,
+      "weight": 8,
+      "current_price": 72.45,
+      "previous_price": 68.39
+    },
+    {
+      "year": 2018,
+      "category": "transportation",
+      "yoy_inflation": 7.550034506556244,
+      "weight": 8,
+      "current_price": 77.92,
+      "previous_price": 72.45
+    },
+    {
+      "year": 2019,
+      "category": "transportation",
+      "yoy_inflation": -1.5272073921971223,
+      "weight": 8,
+      "current_price": 76.73,
+      "previous_price": 77.92
+    },
+    {
+      "year": 2020,
+      "category": "transportation",
+      "yoy_inflation": 3.5970285416395034,
+      "weight": 8,
+      "current_price": 79.49,
+      "previous_price": 76.73
+    },
+    {
+      "year": 2021,
+      "category": "transportation",
+      "yoy_inflation": 25.39942131085673,
+      "weight": 8,
+      "current_price": 99.68,
+      "previous_price": 79.49
+    },
+    {
+      "year": 2022,
+      "category": "transportation",
+      "yoy_inflation": 5.678170144462276,
+      "weight": 8,
+      "current_price": 105.34,
+      "previous_price": 99.68
+    },
+    {
+      "year": 2023,
+      "category": "transportation",
+      "yoy_inflation": 0.09493070058856494,
+      "weight": 8,
+      "current_price": 105.44,
+      "previous_price": 105.34
+    },
+    {
+      "year": 2024,
+      "category": "transportation",
+      "yoy_inflation": -2.5796661608497713,
+      "weight": 8,
+      "current_price": 102.72,
+      "previous_price": 105.44
+    },
+    {
+      "year": 2012,
+      "category": "utilities_monthly",
+      "yoy_inflation": 2.0623811240536583,
+      "weight": 9,
+      "current_price": 1642.0,
+      "previous_price": 1608.82
+    },
+    {
+      "year": 2013,
+      "category": "utilities_monthly",
+      "yoy_inflation": -8.515834348355659,
+      "weight": 9,
+      "current_price": 1502.17,
+      "previous_price": 1642.0
+    },
+    {
+      "year": 2014,
+      "category": "utilities_monthly",
+      "yoy_inflation": -7.287457478181565,
+      "weight": 9,
+      "current_price": 1392.7,
+      "previous_price": 1502.17
+    },
+    {
+      "year": 2015,
+      "category": "utilities_monthly",
+      "yoy_inflation": 17.081927191785727,
+      "weight": 9,
+      "current_price": 1630.6,
+      "previous_price": 1392.7
+    },
+    {
+      "year": 2016,
+      "category": "utilities_monthly",
+      "yoy_inflation": -8.228259536366972,
+      "weight": 9,
+      "current_price": 1496.43,
+      "previous_price": 1630.6
+    },
+    {
+      "year": 2017,
+      "category": "utilities_monthly",
+      "yoy_inflation": 1.0184238487600494,
+      "weight": 9,
+      "current_price": 1511.67,
+      "previous_price": 1496.43
+    },
+    {
+      "year": 2018,
+      "category": "utilities_monthly",
+      "yoy_inflation": 13.181448331977217,
+      "weight": 9,
+      "current_price": 1710.93,
+      "previous_price": 1511.67
+    },
+    {
+      "year": 2019,
+      "category": "utilities_monthly",
+      "yoy_inflation": 10.273360102400448,
+      "weight": 9,
+      "current_price": 1886.7,
+      "previous_price": 1710.93
+    },
+    {
+      "year": 2020,
+      "category": "utilities_monthly",
+      "yoy_inflation": 13.693220967827429,
+      "weight": 9,
+      "current_price": 2145.05,
+      "previous_price": 1886.7
+    },
+    {
+      "year": 2021,
+      "category": "utilities_monthly",
+      "yoy_inflation": 8.033845364909904,
+      "weight": 9,
+      "current_price": 2317.38,
+      "previous_price": 2145.05
+    },
+    {
+      "year": 2022,
+      "category": "utilities_monthly",
+      "yoy_inflation": -1.6423719890566044,
+      "weight": 9,
+      "current_price": 2279.32,
+      "previous_price": 2317.38
+    },
+    {
+      "year": 2023,
+      "category": "utilities_monthly",
+      "yoy_inflation": 39.91409718688029,
+      "weight": 9,
+      "current_price": 3189.09,
+      "previous_price": 2279.32
+    },
+    {
+      "year": 2024,
+      "category": "utilities_monthly",
+      "yoy_inflation": 3.997064993462078,
+      "weight": 9,
+      "current_price": 3316.56,
+      "previous_price": 3189.09
+    }
+  ],
+  "weighted_inflation_by_year": [
+    {
+      "year": 2012,
+      "weighted_inflation": 20.795381394844583,
+      "categories_count": 10
+    },
+    {
+      "year": 2013,
+      "weighted_inflation": 6.04971065767863,
+      "categories_count": 11
+    },
+    {
+      "year": 2014,
+      "weighted_inflation": 8.083064621839394,
+      "categories_count": 11
+    },
+    {
+      "year": 2015,
+      "weighted_inflation": 3.3346707851746213,
+      "categories_count": 11
+    },
+    {
+      "year": 2016,
+      "weighted_inflation": 3.231322329485264,
+      "categories_count": 11
+    },
+    {
+      "year": 2017,
+      "weighted_inflation": 9.47830400767769,
+      "categories_count": 11
+    },
+    {
+      "year": 2018,
+      "weighted_inflation": 2.990775115197013,
+      "categories_count": 11
+    },
+    {
+      "year": 2019,
+      "weighted_inflation": 5.5114206071741485,
+      "categories_count": 11
+    },
+    {
+      "year": 2020,
+      "weighted_inflation": 4.6474390551114855,
+      "categories_count": 11
+    },
+    {
+      "year": 2021,
+      "weighted_inflation": 0.7881333798451534,
+      "categories_count": 11
+    },
+    {
+      "year": 2022,
+      "weighted_inflation": 9.53575281094119,
+      "categories_count": 11
+    },
+    {
+      "year": 2023,
+      "weighted_inflation": 23.119054443319587,
+      "categories_count": 11
+    },
+    {
+      "year": 2024,
+      "weighted_inflation": 3.044508179036025,
+      "categories_count": 11
+    }
+  ],
+  "highest_inflation_categories": [
+    {
+      "category": "restaurants",
+      "cagr": 11.800320600936676,
+      "total_increase": 326.3434903047091
+    },
+    {
+      "category": "drinks_and_coffee",
+      "cagr": 9.82265805142195,
+      "total_increase": 238.06122448979593
+    },
+    {
+      "category": "rent_per_month",
+      "cagr": 8.483104037536581,
+      "total_increase": 188.20886939125648
+    }
+  ],
+  "lowest_inflation_categories": [
+    {
+      "category": "transportation",
+      "cagr": 2.8074130843904976,
+      "total_increase": 43.32356634575136
+    },
+    {
+      "category": "sports_and_leisure",
+      "cagr": 3.376207906912776,
+      "total_increase": 53.98122231468173
+    },
+    {
+      "category": "clothing_and_shoes",
+      "cagr": 4.3464194420333335,
+      "total_increase": 73.8633990113486
+    }
+  ]
+}

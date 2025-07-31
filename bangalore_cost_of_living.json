@@ -1,0 +1,1294 @@
+{
+  "city": "Bangalore",
+  "currency": "INR",
+  "data": {
+    "restaurants": [
+      {
+        "year": 2024,
+        "meal_inexpensive_restaurant": 307.82,
+        "meal_for_2_mid_range_restaurant_three_course": 1680.26,
+        "mcmeal_at_mcdonalds_or_equivalent_combo_meal": 350.70
+      },
+      {
+        "year": 2023,
+        "meal_inexpensive_restaurant": 331.66,
+        "meal_for_2_mid_range_restaurant_three_course": 1647.09,
+        "mcmeal_at_mcdonalds_or_equivalent_combo_meal": 377.93
+      },
+      {
+        "year": 2022,
+        "meal_inexpensive_restaurant": 260.94,
+        "meal_for_2_mid_range_restaurant_three_course": 1368.90,
+        "mcmeal_at_mcdonalds_or_equivalent_combo_meal": 342.25
+      },
+      {
+        "year": 2021,
+        "meal_inexpensive_restaurant": 238.22,
+        "meal_for_2_mid_range_restaurant_three_course": 1163.06,
+        "mcmeal_at_mcdonalds_or_equivalent_combo_meal": 310.97
+      },
+      {
+        "year": 2020,
+        "meal_inexpensive_restaurant": 223.56,
+        "meal_for_2_mid_range_restaurant_three_course": 1023.57,
+        "mcmeal_at_mcdonalds_or_equivalent_combo_meal": 291.77
+      },
+      {
+        "year": 2019,
+        "meal_inexpensive_restaurant": 180.75,
+        "meal_for_2_mid_range_restaurant_three_course": 1037.07,
+        "mcmeal_at_mcdonalds_or_equivalent_combo_meal": 272.08
+      },
+      {
+        "year": 2018,
+        "meal_inexpensive_restaurant": 178.51,
+        "meal_for_2_mid_range_restaurant_three_course": 1056.93,
+        "mcmeal_at_mcdonalds_or_equivalent_combo_meal": 267.37
+      },
+      {
+        "year": 2017,
+        "meal_inexpensive_restaurant": 167.66,
+        "meal_for_2_mid_range_restaurant_three_course": 834.70,
+        "mcmeal_at_mcdonalds_or_equivalent_combo_meal": 259.38
+      },
+      {
+        "year": 2016,
+        "meal_inexpensive_restaurant": 138.48,
+        "meal_for_2_mid_range_restaurant_three_course": 716.64,
+        "mcmeal_at_mcdonalds_or_equivalent_combo_meal": 222.37
+      },
+      {
+        "year": 2015,
+        "meal_inexpensive_restaurant": 122.48,
+        "meal_for_2_mid_range_restaurant_three_course": 670.66,
+        "mcmeal_at_mcdonalds_or_equivalent_combo_meal": 215.64
+      },
+      {
+        "year": 2014,
+        "meal_inexpensive_restaurant": 121.94,
+        "meal_for_2_mid_range_restaurant_three_course": 648.58,
+        "mcmeal_at_mcdonalds_or_equivalent_combo_meal": 203.53
+      },
+      {
+        "year": 2013,
+        "meal_inexpensive_restaurant": 98.61,
+        "meal_for_2_mid_range_restaurant_three_course": 563.20,
+        "mcmeal_at_mcdonalds_or_equivalent_combo_meal": 194.78
+      },
+      {
+        "year": 2012,
+        "meal_inexpensive_restaurant": 100.09,
+        "meal_for_2_mid_range_restaurant_three_course": 630.00,
+        "mcmeal_at_mcdonalds_or_equivalent_combo_meal": 190.30
+      },
+      {
+        "year": 2011,
+        "meal_inexpensive_restaurant": 72.20,
+        "meal_for_2_mid_range_restaurant_three_course": 428.71,
+        "mcmeal_at_mcdonalds_or_equivalent_combo_meal": 190.00
+      }
+    ],
+    "drinks_and_coffee": [
+      {
+        "year": 2024,
+        "domestic_beer_0_5_liter_draught": 235.80,
+        "imported_beer_0_33_liter_bottle": 361.21,
+        "coke_pepsi_0_33_liter_bottle": 40.24,
+        "water_0_33_liter_bottle": 14.68,
+        "cappuccino_regular": 198.78
+      },
+      {
+        "year": 2023,
+        "domestic_beer_0_5_liter_draught": 236.40,
+        "imported_beer_0_33_liter_bottle": 377.67,
+        "coke_pepsi_0_33_liter_bottle": 48.33,
+        "water_0_33_liter_bottle": 19.22,
+        "cappuccino_regular": 193.03
+      },
+      {
+        "year": 2022,
+        "domestic_beer_0_5_liter_draught": 183.93,
+        "imported_beer_0_33_liter_bottle": 308.64,
+        "coke_pepsi_0_33_liter_bottle": 38.14,
+        "water_0_33_liter_bottle": 15.48,
+        "cappuccino_regular": 161.21
+      },
+      {
+        "year": 2021,
+        "domestic_beer_0_5_liter_draught": 163.42,
+        "imported_beer_0_33_liter_bottle": 281.81,
+        "coke_pepsi_0_33_liter_bottle": 35.70,
+        "water_0_33_liter_bottle": 14.35,
+        "cappuccino_regular": 130.75
+      },
+      {
+        "year": 2020,
+        "domestic_beer_0_5_liter_draught": 162.17,
+        "imported_beer_0_33_liter_bottle": 293.32,
+        "coke_pepsi_0_33_liter_bottle": 35.93,
+        "water_0_33_liter_bottle": 14.60,
+        "cappuccino_regular": 134.52
+      },
+      {
+        "year": 2019,
+        "domestic_beer_0_5_liter_draught": 161.42,
+        "imported_beer_0_33_liter_bottle": 293.92,
+        "coke_pepsi_0_33_liter_bottle": 35.28,
+        "water_0_33_liter_bottle": 15.05,
+        "cappuccino_regular": 128.98
+      },
+      {
+        "year": 2018,
+        "domestic_beer_0_5_liter_draught": 156.65,
+        "imported_beer_0_33_liter_bottle": 277.40,
+        "coke_pepsi_0_33_liter_bottle": 34.12,
+        "water_0_33_liter_bottle": 15.29,
+        "cappuccino_regular": 121.76
+      },
+      {
+        "year": 2017,
+        "domestic_beer_0_5_liter_draught": 126.92,
+        "imported_beer_0_33_liter_bottle": 229.96,
+        "coke_pepsi_0_33_liter_bottle": 29.66,
+        "water_0_33_liter_bottle": 14.50,
+        "cappuccino_regular": 103.68
+      },
+      {
+        "year": 2016,
+        "domestic_beer_0_5_liter_draught": 105.19,
+        "imported_beer_0_33_liter_bottle": 181.10,
+        "coke_pepsi_0_33_liter_bottle": 28.27,
+        "water_0_33_liter_bottle": 14.22,
+        "cappuccino_regular": 95.67
+      },
+      {
+        "year": 2015,
+        "domestic_beer_0_5_liter_draught": 97.83,
+        "imported_beer_0_33_liter_bottle": 157.25,
+        "coke_pepsi_0_33_liter_bottle": 26.31,
+        "water_0_33_liter_bottle": 13.48,
+        "cappuccino_regular": 88.00
+      },
+      {
+        "year": 2014,
+        "domestic_beer_0_5_liter_draught": 88.83,
+        "imported_beer_0_33_liter_bottle": 147.47,
+        "coke_pepsi_0_33_liter_bottle": 24.86,
+        "water_0_33_liter_bottle": 14.81,
+        "cappuccino_regular": 77.25
+      },
+      {
+        "year": 2013,
+        "domestic_beer_0_5_liter_draught": 86.60,
+        "imported_beer_0_33_liter_bottle": 137.06,
+        "coke_pepsi_0_33_liter_bottle": 22.27,
+        "water_0_33_liter_bottle": 15.42,
+        "cappuccino_regular": 66.90
+      },
+      {
+        "year": 2012,
+        "domestic_beer_0_5_liter_draught": 78.00,
+        "imported_beer_0_33_liter_bottle": 114.56,
+        "coke_pepsi_0_33_liter_bottle": 21.04,
+        "water_0_33_liter_bottle": 12.91,
+        "cappuccino_regular": 60.38
+      },
+      {
+        "year": 2011,
+        "domestic_beer_0_5_liter_draught": 80.00,
+        "imported_beer_0_33_liter_bottle": 112.74,
+        "coke_pepsi_0_33_liter_bottle": 20.04,
+        "water_0_33_liter_bottle": 13.07,
+        "cappuccino_regular": 58.80
+      }
+    ],
+    "markets_dairy_and_produce": [
+      {
+        "year": 2024,
+        "milk_regular_1_liter": 51.52,
+        "loaf_of_fresh_white_bread_500g": 50.39,
+        "eggs_regular_12": 91.05,
+        "water_1_5_liter_bottle": 29.81,
+        "domestic_beer_0_5_liter_bottle": 180.63,
+        "imported_beer_0_33_liter_bottle": 304.64
+      },
+      {
+        "year": 2023,
+        "milk_regular_1_liter": 50.05,
+        "loaf_of_fresh_white_bread_500g": 49.49,
+        "eggs_regular_12": 85.81,
+        "water_1_5_liter_bottle": 30.17,
+        "domestic_beer_0_5_liter_bottle": 175.07,
+        "imported_beer_0_33_liter_bottle": 291.20
+      },
+      {
+        "year": 2022,
+        "milk_regular_1_liter": 47.37,
+        "loaf_of_fresh_white_bread_500g": 45.69,
+        "eggs_regular_12": 79.00,
+        "water_1_5_liter_bottle": 29.15,
+        "domestic_beer_0_5_liter_bottle": 153.04,
+        "imported_beer_0_33_liter_bottle": 277.04
+      },
+      {
+        "year": 2021,
+        "milk_regular_1_liter": 45.07,
+        "loaf_of_fresh_white_bread_500g": 40.63,
+        "eggs_regular_12": 73.13,
+        "water_1_5_liter_bottle": 28.97,
+        "domestic_beer_0_5_liter_bottle": 151.83,
+        "imported_beer_0_33_liter_bottle": 264.48
+      },
+      {
+        "year": 2020,
+        "milk_regular_1_liter": 43.16,
+        "loaf_of_fresh_white_bread_500g": 40.14,
+        "eggs_regular_12": 66.97,
+        "water_1_5_liter_bottle": 29.19,
+        "domestic_beer_0_5_liter_bottle": 137.21,
+        "imported_beer_0_33_liter_bottle": 238.34
+      },
+      {
+        "year": 2019,
+        "milk_regular_1_liter": 42.27,
+        "loaf_of_fresh_white_bread_500g": 35.25,
+        "eggs_regular_12": 65.41,
+        "water_1_5_liter_bottle": 29.71,
+        "domestic_beer_0_5_liter_bottle": 131.23,
+        "imported_beer_0_33_liter_bottle": 244.20
+      },
+      {
+        "year": 2018,
+        "milk_regular_1_liter": 41.44,
+        "loaf_of_fresh_white_bread_500g": 35.58,
+        "eggs_regular_12": 65.69,
+        "water_1_5_liter_bottle": 31.06,
+        "domestic_beer_0_5_liter_bottle": 122.02,
+        "imported_beer_0_33_liter_bottle": 199.00
+      },
+      {
+        "year": 2017,
+        "milk_regular_1_liter": 39.74,
+        "loaf_of_fresh_white_bread_500g": 33.39,
+        "eggs_regular_12": 61.50,
+        "water_1_5_liter_bottle": 29.88,
+        "domestic_beer_0_5_liter_bottle": 111.64,
+        "imported_beer_0_33_liter_bottle": 179.58
+      },
+      {
+        "year": 2016,
+        "milk_regular_1_liter": 38.35,
+        "loaf_of_fresh_white_bread_500g": 31.17,
+        "eggs_regular_12": 60.17,
+        "water_1_5_liter_bottle": 29.78,
+        "domestic_beer_0_5_liter_bottle": 96.75,
+        "imported_beer_0_33_liter_bottle": 164.59
+      },
+      {
+        "year": 2015,
+        "milk_regular_1_liter": 36.05,
+        "loaf_of_fresh_white_bread_500g": 28.94,
+        "eggs_regular_12": 53.35,
+        "water_1_5_liter_bottle": 28.17,
+        "domestic_beer_0_5_liter_bottle": 94.42,
+        "imported_beer_0_33_liter_bottle": 142.26
+      },
+      {
+        "year": 2014,
+        "milk_regular_1_liter": 35.09,
+        "loaf_of_fresh_white_bread_500g": 27.35,
+        "eggs_regular_12": 53.25,
+        "water_1_5_liter_bottle": 27.02,
+        "domestic_beer_0_5_liter_bottle": 88.28,
+        "imported_beer_0_33_liter_bottle": 146.18
+      },
+      {
+        "year": 2013,
+        "milk_regular_1_liter": 31.63,
+        "loaf_of_fresh_white_bread_500g": 25.62,
+        "eggs_regular_12": 51.67,
+        "water_1_5_liter_bottle": 26.43,
+        "domestic_beer_0_5_liter_bottle": 80.88,
+        "imported_beer_0_33_liter_bottle": 126.03
+      },
+      {
+        "year": 2012,
+        "milk_regular_1_liter": 29.56,
+        "loaf_of_fresh_white_bread_500g": 24.26,
+        "eggs_regular_12": 43.93,
+        "water_1_5_liter_bottle": 22.85,
+        "domestic_beer_0_5_liter_bottle": 76.42,
+        "imported_beer_0_33_liter_bottle": 129.71
+      },
+      {
+        "year": 2011,
+        "milk_regular_1_liter": 23.40,
+        "loaf_of_fresh_white_bread_500g": 20.21,
+        "eggs_regular_12": 39.77,
+        "water_1_5_liter_bottle": 22.33,
+        "domestic_beer_0_5_liter_bottle": 65.90,
+        "imported_beer_0_33_liter_bottle": 109.29
+      }
+    ],
+    "markets_fruits_and_vegetables": [
+      {
+        "year": 2024,
+        "apples_1kg": 232.98,
+        "oranges_1kg": 103.56,
+        "potato_1kg": 45.01,
+        "lettuce_1_head": 50.07,
+        "rice_white_1kg": 68.88,
+        "tomato_1kg": 43.88,
+        "banana_1kg": 70.16,
+        "onion_1kg": 46.74
+      },
+      {
+        "year": 2023,
+        "apples_1kg": 212.14,
+        "oranges_1kg": 98.90,
+        "potato_1kg": 34.72,
+        "lettuce_1_head": 46.63,
+        "rice_white_1kg": 62.87,
+        "tomato_1kg": 37.34,
+        "banana_1kg": 67.22,
+        "onion_1kg": 35.38
+      },
+      {
+        "year": 2022,
+        "apples_1kg": 205.02,
+        "oranges_1kg": 88.54,
+        "potato_1kg": 34.56,
+        "lettuce_1_head": 39.88,
+        "rice_white_1kg": 61.49,
+        "tomato_1kg": 36.14,
+        "banana_1kg": 54.96,
+        "onion_1kg": 35.28
+      },
+      {
+        "year": 2021,
+        "apples_1kg": 187.88,
+        "oranges_1kg": 79.71,
+        "potato_1kg": 32.97,
+        "lettuce_1_head": 37.95,
+        "rice_white_1kg": 58.49,
+        "tomato_1kg": 28.75,
+        "banana_1kg": 48.66,
+        "onion_1kg": 34.61
+      },
+      {
+        "year": 2020,
+        "apples_1kg": 177.62,
+        "oranges_1kg": 74.23,
+        "potato_1kg": 35.22,
+        "lettuce_1_head": 42.04,
+        "rice_white_1kg": 56.92,
+        "tomato_1kg": 30.30,
+        "banana_1kg": 52.10,
+        "onion_1kg": 37.27
+      },
+      {
+        "year": 2019,
+        "apples_1kg": 168.12,
+        "oranges_1kg": 76.15,
+        "potato_1kg": 29.14,
+        "lettuce_1_head": 46.56,
+        "rice_white_1kg": 54.85,
+        "tomato_1kg": 30.98,
+        "banana_1kg": 56.43,
+        "onion_1kg": 32.59
+      },
+      {
+        "year": 2018,
+        "apples_1kg": 163.98,
+        "oranges_1kg": 75.49,
+        "potato_1kg": 28.36,
+        "lettuce_1_head": 43.24,
+        "rice_white_1kg": 58.24,
+        "tomato_1kg": 26.78,
+        "banana_1kg": 59.54,
+        "onion_1kg": 30.56
+      },
+      {
+        "year": 2017,
+        "apples_1kg": 167.79,
+        "oranges_1kg": 66.42,
+        "potato_1kg": 25.13,
+        "lettuce_1_head": 42.65,
+        "rice_white_1kg": 53.86,
+        "tomato_1kg": 29.97,
+        "banana_1kg": 52.13,
+        "onion_1kg": 26.91
+      },
+      {
+        "year": 2016,
+        "apples_1kg": 157.43,
+        "oranges_1kg": 67.22,
+        "potato_1kg": 27.62,
+        "lettuce_1_head": 41.55,
+        "rice_white_1kg": 51.13,
+        "tomato_1kg": 28.12,
+        "banana_1kg": 49.65,
+        "onion_1kg": 28.06
+      },
+      {
+        "year": 2015,
+        "apples_1kg": 158.13,
+        "oranges_1kg": 60.19,
+        "potato_1kg": 29.77,
+        "lettuce_1_head": 30.88,
+        "rice_white_1kg": 51.66,
+        "tomato_1kg": 29.86,
+        "banana_1kg": 48.93,
+        "onion_1kg": 37.54
+      },
+      {
+        "year": 2014,
+        "apples_1kg": 164.02,
+        "oranges_1kg": 78.80,
+        "potato_1kg": 27.97,
+        "lettuce_1_head": 26.93,
+        "rice_white_1kg": 51.28,
+        "tomato_1kg": 29.32,
+        "banana_1kg": null,
+        "onion_1kg": null
+      },
+      {
+        "year": 2013,
+        "apples_1kg": 147.73,
+        "oranges_1kg": 72.73,
+        "potato_1kg": 29.04,
+        "lettuce_1_head": 27.41,
+        "rice_white_1kg": 48.88,
+        "tomato_1kg": 32.25,
+        "banana_1kg": null,
+        "onion_1kg": null
+      },
+      {
+        "year": 2012,
+        "apples_1kg": 134.64,
+        "oranges_1kg": 73.71,
+        "potato_1kg": 23.97,
+        "lettuce_1_head": 31.39,
+        "rice_white_1kg": 40.50,
+        "tomato_1kg": 20.09,
+        "banana_1kg": null,
+        "onion_1kg": null
+      },
+      {
+        "year": 2011,
+        "apples_1kg": 116.25,
+        "oranges_1kg": 63.85,
+        "potato_1kg": 24.79,
+        "lettuce_1_head": 24.17,
+        "rice_white_1kg": null,
+        "tomato_1kg": null,
+        "banana_1kg": null,
+        "onion_1kg": null
+      }
+    ],
+    "markets_meat_and_other": [
+      {
+        "year": 2024,
+        "local_cheese_1kg": 632.71,
+        "bottle_of_wine_mid_range": 1007.81,
+        "cigarettes_20_pack_marlboro": 356.06,
+        "chicken_fillets_1kg": 344.69,
+        "beef_round_1kg_or_equivalent_back_leg_red_meat": 617.03
+      },
+      {
+        "year": 2023,
+        "local_cheese_1kg": 637.22,
+        "bottle_of_wine_mid_range": 981.10,
+        "cigarettes_20_pack_marlboro": 348.58,
+        "chicken_fillets_1kg": 353.39,
+        "beef_round_1kg_or_equivalent_back_leg_red_meat": 613.54
+      },
+      {
+        "year": 2022,
+        "local_cheese_1kg": 517.43,
+        "bottle_of_wine_mid_range": 833.84,
+        "cigarettes_20_pack_marlboro": 345.43,
+        "chicken_fillets_1kg": 307.08,
+        "beef_round_1kg_or_equivalent_back_leg_red_meat": 536.81
+      },
+      {
+        "year": 2021,
+        "local_cheese_1kg": 495.55,
+        "bottle_of_wine_mid_range": 770.12,
+        "cigarettes_20_pack_marlboro": 339.22,
+        "chicken_fillets_1kg": 297.54,
+        "beef_round_1kg_or_equivalent_back_leg_red_meat": 563.36
+      },
+      {
+        "year": 2020,
+        "local_cheese_1kg": 521.81,
+        "bottle_of_wine_mid_range": 725.79,
+        "cigarettes_20_pack_marlboro": 325.31,
+        "chicken_fillets_1kg": 265.77,
+        "beef_round_1kg_or_equivalent_back_leg_red_meat": 438.39
+      },
+      {
+        "year": 2019,
+        "local_cheese_1kg": 483.55,
+        "bottle_of_wine_mid_range": 685.71,
+        "cigarettes_20_pack_marlboro": 280.14,
+        "chicken_fillets_1kg": 246.76,
+        "beef_round_1kg_or_equivalent_back_leg_red_meat": 375.20
+      },
+      {
+        "year": 2018,
+        "local_cheese_1kg": 438.84,
+        "bottle_of_wine_mid_range": 654.44,
+        "cigarettes_20_pack_marlboro": 289.78,
+        "chicken_fillets_1kg": 258.82,
+        "beef_round_1kg_or_equivalent_back_leg_red_meat": 404.26
+      },
+      {
+        "year": 2017,
+        "local_cheese_1kg": 400.00,
+        "bottle_of_wine_mid_range": 642.50,
+        "cigarettes_20_pack_marlboro": 242.48,
+        "chicken_fillets_1kg": 247.68,
+        "beef_round_1kg_or_equivalent_back_leg_red_meat": 358.33
+      },
+      {
+        "year": 2016,
+        "local_cheese_1kg": 438.43,
+        "bottle_of_wine_mid_range": 643.31,
+        "cigarettes_20_pack_marlboro": 204.14,
+        "chicken_fillets_1kg": 228.25,
+        "beef_round_1kg_or_equivalent_back_leg_red_meat": 308.21
+      },
+      {
+        "year": 2015,
+        "local_cheese_1kg": 360.16,
+        "bottle_of_wine_mid_range": 522.14,
+        "cigarettes_20_pack_marlboro": 188.28,
+        "chicken_fillets_1kg": 216.70,
+        "beef_round_1kg_or_equivalent_back_leg_red_meat": 301.54
+      },
+      {
+        "year": 2014,
+        "local_cheese_1kg": 281.21,
+        "bottle_of_wine_mid_range": 532.81,
+        "cigarettes_20_pack_marlboro": 147.86,
+        "chicken_fillets_1kg": 214.16,
+        "beef_round_1kg_or_equivalent_back_leg_red_meat": null
+      },
+      {
+        "year": 2013,
+        "local_cheese_1kg": 296.90,
+        "bottle_of_wine_mid_range": 551.94,
+        "cigarettes_20_pack_marlboro": 125.70,
+        "chicken_fillets_1kg": 202.17,
+        "beef_round_1kg_or_equivalent_back_leg_red_meat": null
+      },
+      {
+        "year": 2012,
+        "local_cheese_1kg": 236.92,
+        "bottle_of_wine_mid_range": 426.67,
+        "cigarettes_20_pack_marlboro": 92.14,
+        "chicken_fillets_1kg": 181.17,
+        "beef_round_1kg_or_equivalent_back_leg_red_meat": null
+      },
+      {
+        "year": 2011,
+        "local_cheese_1kg": 317.86,
+        "bottle_of_wine_mid_range": 381.12,
+        "cigarettes_20_pack_marlboro": 100.05,
+        "chicken_fillets_1kg": 148.46,
+        "beef_round_1kg_or_equivalent_back_leg_red_meat": null
+      }
+    ],
+    "rent_per_month": [
+      {
+        "year": 2024,
+        "apartment_1_bedroom_in_city_centre": 27112.99,
+        "apartment_1_bedroom_outside_of_centre": 15616.06,
+        "apartment_3_bedrooms_in_city_centre": 70430.84,
+        "apartment_3_bedrooms_outside_of_centre": 39963.11
+      },
+      {
+        "year": 2023,
+        "apartment_1_bedroom_in_city_centre": 25021.13,
+        "apartment_1_bedroom_outside_of_centre": 14944.54,
+        "apartment_3_bedrooms_in_city_centre": 66440.92,
+        "apartment_3_bedrooms_outside_of_centre": 38811.20
+      },
+      {
+        "year": 2022,
+        "apartment_1_bedroom_in_city_centre": 19232.65,
+        "apartment_1_bedroom_outside_of_centre": 11773.38,
+        "apartment_3_bedrooms_in_city_centre": 50416.67,
+        "apartment_3_bedrooms_outside_of_centre": 29743.42
+      },
+      {
+        "year": 2021,
+        "apartment_1_bedroom_in_city_centre": 17363.01,
+        "apartment_1_bedroom_outside_of_centre": 10685.60,
+        "apartment_3_bedrooms_in_city_centre": 42583.46,
+        "apartment_3_bedrooms_outside_of_centre": 25485.51
+      },
+      {
+        "year": 2020,
+        "apartment_1_bedroom_in_city_centre": 18028.65,
+        "apartment_1_bedroom_outside_of_centre": 10856.72,
+        "apartment_3_bedrooms_in_city_centre": 44334.82,
+        "apartment_3_bedrooms_outside_of_centre": 26968.89
+      },
+      {
+        "year": 2019,
+        "apartment_1_bedroom_in_city_centre": 17642.40,
+        "apartment_1_bedroom_outside_of_centre": 10245.68,
+        "apartment_3_bedrooms_in_city_centre": 43800.81,
+        "apartment_3_bedrooms_outside_of_centre": 25835.13
+      },
+      {
+        "year": 2018,
+        "apartment_1_bedroom_in_city_centre": 15991.35,
+        "apartment_1_bedroom_outside_of_centre": 9542.32,
+        "apartment_3_bedrooms_in_city_centre": 40238.99,
+        "apartment_3_bedrooms_outside_of_centre": 24368.42
+      },
+      {
+        "year": 2017,
+        "apartment_1_bedroom_in_city_centre": 16287.97,
+        "apartment_1_bedroom_outside_of_centre": 10046.88,
+        "apartment_3_bedrooms_in_city_centre": 41042.21,
+        "apartment_3_bedrooms_outside_of_centre": 24656.25
+      },
+      {
+        "year": 2016,
+        "apartment_1_bedroom_in_city_centre": 14647.34,
+        "apartment_1_bedroom_outside_of_centre": 8710.90,
+        "apartment_3_bedrooms_in_city_centre": 36946.08,
+        "apartment_3_bedrooms_outside_of_centre": 22690.05
+      },
+      {
+        "year": 2015,
+        "apartment_1_bedroom_in_city_centre": 14227.67,
+        "apartment_1_bedroom_outside_of_centre": 8779.63,
+        "apartment_3_bedrooms_in_city_centre": 35828.00,
+        "apartment_3_bedrooms_outside_of_centre": 22272.69
+      },
+      {
+        "year": 2014,
+        "apartment_1_bedroom_in_city_centre": 13626.09,
+        "apartment_1_bedroom_outside_of_centre": 8085.94,
+        "apartment_3_bedrooms_in_city_centre": 35023.53,
+        "apartment_3_bedrooms_outside_of_centre": 21390.62
+      },
+      {
+        "year": 2013,
+        "apartment_1_bedroom_in_city_centre": 12550.72,
+        "apartment_1_bedroom_outside_of_centre": 7869.23,
+        "apartment_3_bedrooms_in_city_centre": 33151.52,
+        "apartment_3_bedrooms_outside_of_centre": 20335.82
+      },
+      {
+        "year": 2012,
+        "apartment_1_bedroom_in_city_centre": 11529.41,
+        "apartment_1_bedroom_outside_of_centre": 6944.44,
+        "apartment_3_bedrooms_in_city_centre": 31250.00,
+        "apartment_3_bedrooms_outside_of_centre": 18138.89
+      },
+      {
+        "year": 2011,
+        "apartment_1_bedroom_in_city_centre": 9407.41,
+        "apartment_1_bedroom_outside_of_centre": 5740.00,
+        "apartment_3_bedrooms_in_city_centre": 23720.00,
+        "apartment_3_bedrooms_outside_of_centre": 14851.85
+      }
+    ],
+    "buy_apartment_price": [
+      {
+        "year": 2024,
+        "price_per_square_meter_to_buy_apartment_in_city_centre": 194404.25,
+        "price_per_square_meter_to_buy_apartment_outside_of_centre": 94982.02
+      },
+      {
+        "year": 2023,
+        "price_per_square_meter_to_buy_apartment_in_city_centre": 211237.83,
+        "price_per_square_meter_to_buy_apartment_outside_of_centre": 103771.36
+      },
+      {
+        "year": 2022,
+        "price_per_square_meter_to_buy_apartment_in_city_centre": 132986.33,
+        "price_per_square_meter_to_buy_apartment_outside_of_centre": 64187.54
+      },
+      {
+        "year": 2021,
+        "price_per_square_meter_to_buy_apartment_in_city_centre": 136654.51,
+        "price_per_square_meter_to_buy_apartment_outside_of_centre": 62576.15
+      },
+      {
+        "year": 2020,
+        "price_per_square_meter_to_buy_apartment_in_city_centre": 128088.56,
+        "price_per_square_meter_to_buy_apartment_outside_of_centre": 57654.82
+      },
+      {
+        "year": 2019,
+        "price_per_square_meter_to_buy_apartment_in_city_centre": 131715.05,
+        "price_per_square_meter_to_buy_apartment_outside_of_centre": 55853.70
+      },
+      {
+        "year": 2018,
+        "price_per_square_meter_to_buy_apartment_in_city_centre": 120093.51,
+        "price_per_square_meter_to_buy_apartment_outside_of_centre": 54783.00
+      },
+      {
+        "year": 2017,
+        "price_per_square_meter_to_buy_apartment_in_city_centre": 117610.94,
+        "price_per_square_meter_to_buy_apartment_outside_of_centre": 50753.03
+      },
+      {
+        "year": 2016,
+        "price_per_square_meter_to_buy_apartment_in_city_centre": 110999.49,
+        "price_per_square_meter_to_buy_apartment_outside_of_centre": 49772.10
+      },
+      {
+        "year": 2015,
+        "price_per_square_meter_to_buy_apartment_in_city_centre": 105724.87,
+        "price_per_square_meter_to_buy_apartment_outside_of_centre": 48392.59
+      },
+      {
+        "year": 2014,
+        "price_per_square_meter_to_buy_apartment_in_city_centre": 106372.11,
+        "price_per_square_meter_to_buy_apartment_outside_of_centre": 49131.42
+      },
+      {
+        "year": 2013,
+        "price_per_square_meter_to_buy_apartment_in_city_centre": 87037.20,
+        "price_per_square_meter_to_buy_apartment_outside_of_centre": 40433.37
+      },
+      {
+        "year": 2012,
+        "price_per_square_meter_to_buy_apartment_in_city_centre": 76969.39,
+        "price_per_square_meter_to_buy_apartment_outside_of_centre": 36664.57
+      },
+      {
+        "year": 2011,
+        "price_per_square_meter_to_buy_apartment_in_city_centre": 63476.19,
+        "price_per_square_meter_to_buy_apartment_outside_of_centre": 32291.73
+      }
+    ],
+    "salaries_and_financing": [
+      {
+        "year": 2024,
+        "average_monthly_net_salary_after_tax": 98536.92
+      },
+      {
+        "year": 2023,
+        "average_monthly_net_salary_after_tax": 114228.79
+      },
+      {
+        "year": 2022,
+        "average_monthly_net_salary_after_tax": 96221.25
+      },
+      {
+        "year": 2021,
+        "average_monthly_net_salary_after_tax": 76680.93
+      },
+      {
+        "year": 2020,
+        "average_monthly_net_salary_after_tax": 52526.34
+      },
+      {
+        "year": 2019,
+        "average_monthly_net_salary_after_tax": 52181.65
+      },
+      {
+        "year": 2018,
+        "average_monthly_net_salary_after_tax": 51822.23
+      },
+      {
+        "year": 2017,
+        "average_monthly_net_salary_after_tax": 55801.04
+      },
+      {
+        "year": 2016,
+        "average_monthly_net_salary_after_tax": 49415.25
+      },
+      {
+        "year": 2015,
+        "average_monthly_net_salary_after_tax": 47685.15
+      },
+      {
+        "year": 2014,
+        "average_monthly_net_salary_after_tax": 45102.56
+      },
+      {
+        "year": 2013,
+        "average_monthly_net_salary_after_tax": 39425.00
+      },
+      {
+        "year": 2012,
+        "average_monthly_net_salary_after_tax": 35586.21
+      },
+      {
+        "year": 2011,
+        "average_monthly_net_salary_after_tax": 31125.00
+      }
+    ],
+    "transportation": [
+      {
+        "year": 2024,
+        "one_way_ticket_local_transport": 48.98,
+        "gasoline_1_liter": 102.72
+      },
+      {
+        "year": 2023,
+        "one_way_ticket_local_transport": 46.18,
+        "gasoline_1_liter": 105.44
+      },
+      {
+        "year": 2022,
+        "one_way_ticket_local_transport": 43.43,
+        "gasoline_1_liter": 105.34
+      },
+      {
+        "year": 2021,
+        "one_way_ticket_local_transport": 40.48,
+        "gasoline_1_liter": 99.68
+      },
+      {
+        "year": 2020,
+        "one_way_ticket_local_transport": 43.51,
+        "gasoline_1_liter": 79.49
+      },
+      {
+        "year": 2019,
+        "one_way_ticket_local_transport": 38.98,
+        "gasoline_1_liter": 76.73
+      },
+      {
+        "year": 2018,
+        "one_way_ticket_local_transport": 34.66,
+        "gasoline_1_liter": 77.92
+      },
+      {
+        "year": 2017,
+        "one_way_ticket_local_transport": 32.00,
+        "gasoline_1_liter": 72.45
+      },
+      {
+        "year": 2016,
+        "one_way_ticket_local_transport": 25.14,
+        "gasoline_1_liter": 68.39
+      },
+      {
+        "year": 2015,
+        "one_way_ticket_local_transport": 24.52,
+        "gasoline_1_liter": 69.57
+      },
+      {
+        "year": 2014,
+        "one_way_ticket_local_transport": 24.23,
+        "gasoline_1_liter": 78.60
+      },
+      {
+        "year": 2013,
+        "one_way_ticket_local_transport": 20.37,
+        "gasoline_1_liter": 77.57
+      },
+      {
+        "year": 2012,
+        "one_way_ticket_local_transport": 18.20,
+        "gasoline_1_liter": 76.91
+      },
+      {
+        "year": 2011,
+        "one_way_ticket_local_transport": 20.24,
+        "gasoline_1_liter": 71.67
+      }
+    ],
+    "monthly_pass": [
+      {
+        "year": 2024,
+        "monthly_pass_regular_price": 1438.46
+      },
+      {
+        "year": 2023,
+        "monthly_pass_regular_price": 1606.54
+      },
+      {
+        "year": 2022,
+        "monthly_pass_regular_price": 1365.49
+      },
+      {
+        "year": 2021,
+        "monthly_pass_regular_price": 1306.48
+      },
+      {
+        "year": 2020,
+        "monthly_pass_regular_price": 1560.32
+      },
+      {
+        "year": 2019,
+        "monthly_pass_regular_price": 1534.81
+      },
+      {
+        "year": 2018,
+        "monthly_pass_regular_price": 1527.87
+      },
+      {
+        "year": 2017,
+        "monthly_pass_regular_price": 1441.92
+      },
+      {
+        "year": 2016,
+        "monthly_pass_regular_price": 1415.00
+      },
+      {
+        "year": 2015,
+        "monthly_pass_regular_price": 1341.62
+      },
+      {
+        "year": 2014,
+        "monthly_pass_regular_price": 1331.34
+      },
+      {
+        "year": 2013,
+        "monthly_pass_regular_price": 1127.09
+      },
+      {
+        "year": 2012,
+        "monthly_pass_regular_price": 1037.93
+      },
+      {
+        "year": 2011,
+        "monthly_pass_regular_price": 770.28
+      }
+    ],
+    "mortgage_interest_rate": [
+      {
+        "year": 2024,
+        "mortgage_interest_rate_percentages_yearly_20_years_fixed_rate": 9.44
+      },
+      {
+        "year": 2023,
+        "mortgage_interest_rate_percentages_yearly_20_years_fixed_rate": 9.45
+      },
+      {
+        "year": 2022,
+        "mortgage_interest_rate_percentages_yearly_20_years_fixed_rate": 7.88
+      },
+      {
+        "year": 2021,
+        "mortgage_interest_rate_percentages_yearly_20_years_fixed_rate": 7.78
+      },
+      {
+        "year": 2020,
+        "mortgage_interest_rate_percentages_yearly_20_years_fixed_rate": 9.04
+      },
+      {
+        "year": 2019,
+        "mortgage_interest_rate_percentages_yearly_20_years_fixed_rate": 9.46
+      },
+      {
+        "year": 2018,
+        "mortgage_interest_rate_percentages_yearly_20_years_fixed_rate": 9.49
+      },
+      {
+        "year": 2017,
+        "mortgage_interest_rate_percentages_yearly_20_years_fixed_rate": 9.73
+      },
+      {
+        "year": 2016,
+        "mortgage_interest_rate_percentages_yearly_20_years_fixed_rate": 10.44
+      },
+      {
+        "year": 2015,
+        "mortgage_interest_rate_percentages_yearly_20_years_fixed_rate": 10.87
+      },
+      {
+        "year": 2014,
+        "mortgage_interest_rate_percentages_yearly_20_years_fixed_rate": 11.07
+      },
+      {
+        "year": 2013,
+        "mortgage_interest_rate_percentages_yearly_20_years_fixed_rate": 11.35
+      },
+      {
+        "year": 2012,
+        "mortgage_interest_rate_percentages_yearly_20_years_fixed_rate": 10.87
+      },
+      {
+        "year": 2011,
+        "mortgage_interest_rate_percentages_yearly_20_years_fixed_rate": 10.47
+      }
+    ],
+    "utilities_monthly": [
+      {
+        "year": 2024,
+        "basic_electricity_heating_cooling_water_garbage_for_85m2_apartment": 3316.56,
+        "internet_60_mbps_or_more_unlimited_data_cable_adsl": 965.46,
+        "mobile_phone_monthly_plan_with_calls_and_10gb_data": 372.16
+      },
+      {
+        "year": 2023,
+        "basic_electricity_heating_cooling_water_garbage_for_85m2_apartment": 3189.09,
+        "internet_60_mbps_or_more_unlimited_data_cable_adsl": 932.25,
+        "mobile_phone_monthly_plan_with_calls_and_10gb_data": 446.51
+      },
+      {
+        "year": 2022,
+        "basic_electricity_heating_cooling_water_garbage_for_85m2_apartment": 2279.32,
+        "internet_60_mbps_or_more_unlimited_data_cable_adsl": 898.93,
+        "mobile_phone_monthly_plan_with_calls_and_10gb_data": null
+      },
+      {
+        "year": 2021,
+        "basic_electricity_heating_cooling_water_garbage_for_85m2_apartment": 2317.38,
+        "internet_60_mbps_or_more_unlimited_data_cable_adsl": 878.36,
+        "mobile_phone_monthly_plan_with_calls_and_10gb_data": null
+      },
+      {
+        "year": 2020,
+        "basic_electricity_heating_cooling_water_garbage_for_85m2_apartment": 2145.05,
+        "internet_60_mbps_or_more_unlimited_data_cable_adsl": 1109.01,
+        "mobile_phone_monthly_plan_with_calls_and_10gb_data": null
+      },
+      {
+        "year": 2019,
+        "basic_electricity_heating_cooling_water_garbage_for_85m2_apartment": 1886.70,
+        "internet_60_mbps_or_more_unlimited_data_cable_adsl": 1071.09,
+        "mobile_phone_monthly_plan_with_calls_and_10gb_data": null
+      },
+      {
+        "year": 2018,
+        "basic_electricity_heating_cooling_water_garbage_for_85m2_apartment": 1710.93,
+        "internet_60_mbps_or_more_unlimited_data_cable_adsl": 1213.76,
+        "mobile_phone_monthly_plan_with_calls_and_10gb_data": null
+      },
+      {
+        "year": 2017,
+        "basic_electricity_heating_cooling_water_garbage_for_85m2_apartment": 1511.67,
+        "internet_60_mbps_or_more_unlimited_data_cable_adsl": 1350.46,
+        "mobile_phone_monthly_plan_with_calls_and_10gb_data": null
+      },
+      {
+        "year": 2016,
+        "basic_electricity_heating_cooling_water_garbage_for_85m2_apartment": 1496.43,
+        "internet_60_mbps_or_more_unlimited_data_cable_adsl": 1220.29,
+        "mobile_phone_monthly_plan_with_calls_and_10gb_data": null
+      },
+      {
+        "year": 2015,
+        "basic_electricity_heating_cooling_water_garbage_for_85m2_apartment": 1630.60,
+        "internet_60_mbps_or_more_unlimited_data_cable_adsl": 1204.86,
+        "mobile_phone_monthly_plan_with_calls_and_10gb_data": null
+      },
+      {
+        "year": 2014,
+        "basic_electricity_heating_cooling_water_garbage_for_85m2_apartment": 1392.70,
+        "internet_60_mbps_or_more_unlimited_data_cable_adsl": 1346.27,
+        "mobile_phone_monthly_plan_with_calls_and_10gb_data": null
+      },
+      {
+        "year": 2013,
+        "basic_electricity_heating_cooling_water_garbage_for_85m2_apartment": 1502.17,
+        "internet_60_mbps_or_more_unlimited_data_cable_adsl": 1398.96,
+        "mobile_phone_monthly_plan_with_calls_and_10gb_data": null
+      },
+      {
+        "year": 2012,
+        "basic_electricity_heating_cooling_water_garbage_for_85m2_apartment": 1642.00,
+        "internet_60_mbps_or_more_unlimited_data_cable_adsl": 1287.38,
+        "mobile_phone_monthly_plan_with_calls_and_10gb_data": null
+      },
+      {
+        "year": 2011,
+        "basic_electricity_heating_cooling_water_garbage_for_85m2_apartment": 1608.82,
+        "internet_60_mbps_or_more_unlimited_data_cable_adsl": 1251.44,
+        "mobile_phone_monthly_plan_with_calls_and_10gb_data": null
+      }
+    ],
+    "sports_and_leisure": [
+      {
+        "year": 2024,
+        "fitness_club_monthly_fee_for_1_adult": 1831.93,
+        "tennis_court_rent_1_hour_on_weekend": 486.57,
+        "cinema_international_release_1_seat": 421.57
+      },
+      {
+        "year": 2023,
+        "fitness_club_monthly_fee_for_1_adult": 1804.57,
+        "tennis_court_rent_1_hour_on_weekend": 522.93,
+        "cinema_international_release_1_seat": 405.83
+      },
+      {
+        "year": 2022,
+        "fitness_club_monthly_fee_for_1_adult": 1699.13,
+        "tennis_court_rent_1_hour_on_weekend": 478.45,
+        "cinema_international_release_1_seat": 381.35
+      },
+      {
+        "year": 2021,
+        "fitness_club_monthly_fee_for_1_adult": 1560.06,
+        "tennis_court_rent_1_hour_on_weekend": 416.02,
+        "cinema_international_release_1_seat": 320.85
+      },
+      {
+        "year": 2020,
+        "fitness_club_monthly_fee_for_1_adult": 1631.51,
+        "tennis_court_rent_1_hour_on_weekend": 373.27,
+        "cinema_international_release_1_seat": 329.82
+      },
+      {
+        "year": 2019,
+        "fitness_club_monthly_fee_for_1_adult": 1693.71,
+        "tennis_court_rent_1_hour_on_weekend": 427.99,
+        "cinema_international_release_1_seat": 332.97
+      },
+      {
+        "year": 2018,
+        "fitness_club_monthly_fee_for_1_adult": 1681.08,
+        "tennis_court_rent_1_hour_on_weekend": 422.20,
+        "cinema_international_release_1_seat": 322.21
+      },
+      {
+        "year": 2017,
+        "fitness_club_monthly_fee_for_1_adult": 1918.99,
+        "tennis_court_rent_1_hour_on_weekend": 403.66,
+        "cinema_international_release_1_seat": 318.75
+      },
+      {
+        "year": 2016,
+        "fitness_club_monthly_fee_for_1_adult": 1618.86,
+        "tennis_court_rent_1_hour_on_weekend": 449.42,
+        "cinema_international_release_1_seat": 302.56
+      },
+      {
+        "year": 2015,
+        "fitness_club_monthly_fee_for_1_adult": 1514.36,
+        "tennis_court_rent_1_hour_on_weekend": 375.89,
+        "cinema_international_release_1_seat": 286.50
+      },
+      {
+        "year": 2014,
+        "fitness_club_monthly_fee_for_1_adult": 1583.33,
+        "tennis_court_rent_1_hour_on_weekend": 427.27,
+        "cinema_international_release_1_seat": 283.64
+      },
+      {
+        "year": 2013,
+        "fitness_club_monthly_fee_for_1_adult": 1567.11,
+        "tennis_court_rent_1_hour_on_weekend": 327.78,
+        "cinema_international_release_1_seat": 280.96
+      },
+      {
+        "year": 2012,
+        "fitness_club_monthly_fee_for_1_adult": 1276.00,
+        "tennis_court_rent_1_hour_on_weekend": 244.44,
+        "cinema_international_release_1_seat": 257.74
+      },
+      {
+        "year": 2011,
+        "fitness_club_monthly_fee_for_1_adult": 1189.71,
+        "tennis_court_rent_1_hour_on_weekend": 300.00,
+        "cinema_international_release_1_seat": 204.74
+      }
+    ],
+    "clothing_and_shoes": [
+      {
+        "year": 2024,
+        "one_pair_of_jeans_levis_501_or_similar": 2746.92,
+        "one_summer_dress_in_a_chain_store_zara_h_and_m": 2600.00,
+        "one_pair_of_nike_running_shoes_mid_range": 4561.78,
+        "one_pair_of_men_leather_business_shoes": 3334.16
+      },
+      {
+        "year": 2023,
+        "one_pair_of_jeans_levis_501_or_similar": 2897.52,
+        "one_summer_dress_in_a_chain_store_zara_h_and_m": 2932.16,
+        "one_pair_of_nike_running_shoes_mid_range": 4444.76,
+        "one_pair_of_men_leather_business_shoes": 3651.62
+      },
+      {
+        "year": 2022,
+        "one_pair_of_jeans_levis_501_or_similar": 2453.53,
+        "one_summer_dress_in_a_chain_store_zara_h_and_m": 2442.26,
+        "one_pair_of_nike_running_shoes_mid_range": 3808.72,
+        "one_pair_of_men_leather_business_shoes": 3184.44
+      },
+      {
+        "year": 2021,
+        "one_pair_of_jeans_levis_501_or_similar": 2149.99,
+        "one_summer_dress_in_a_chain_store_zara_h_and_m": 2203.88,
+        "one_pair_of_nike_running_shoes_mid_range": 3653.21,
+        "one_pair_of_men_leather_business_shoes": 2792.45
+      },
+      {
+        "year": 2020,
+        "one_pair_of_jeans_levis_501_or_similar": 2338.19,
+        "one_summer_dress_in_a_chain_store_zara_h_and_m": 2246.46,
+        "one_pair_of_nike_running_shoes_mid_range": 3756.87,
+        "one_pair_of_men_leather_business_shoes": 2957.66
+      },
+      {
+        "year": 2019,
+        "one_pair_of_jeans_levis_501_or_similar": 2446.38,
+        "one_summer_dress_in_a_chain_store_zara_h_and_m": 2384.22,
+        "one_pair_of_nike_running_shoes_mid_range": 3716.45,
+        "one_pair_of_men_leather_business_shoes": 2919.93
+      },
+      {
+        "year": 2018,
+        "one_pair_of_jeans_levis_501_or_similar": 2511.12,
+        "one_summer_dress_in_a_chain_store_zara_h_and_m": 2594.51,
+        "one_pair_of_nike_running_shoes_mid_range": 3686.64,
+        "one_pair_of_men_leather_business_shoes": 2997.45
+      },
+      {
+        "year": 2017,
+        "one_pair_of_jeans_levis_501_or_similar": 2495.75,
+        "one_summer_dress_in_a_chain_store_zara_h_and_m": 2627.59,
+        "one_pair_of_nike_running_shoes_mid_range": 3686.46,
+        "one_pair_of_men_leather_business_shoes": 3027.45
+      },
+      {
+        "year": 2016,
+        "one_pair_of_jeans_levis_501_or_similar": 2410.15,
+        "one_summer_dress_in_a_chain_store_zara_h_and_m": 2575.33,
+        "one_pair_of_nike_running_shoes_mid_range": 3473.53,
+        "one_pair_of_men_leather_business_shoes": 2830.27
+      },
+      {
+        "year": 2015,
+        "one_pair_of_jeans_levis_501_or_similar": 2345.43,
+        "one_summer_dress_in_a_chain_store_zara_h_and_m": 2682.24,
+        "one_pair_of_nike_running_shoes_mid_range": 3531.51,
+        "one_pair_of_men_leather_business_shoes": 2723.84
+      },
+      {
+        "year": 2014,
+        "one_pair_of_jeans_levis_501_or_similar": 2448.96,
+        "one_summer_dress_in_a_chain_store_zara_h_and_m": 2307.89,
+        "one_pair_of_nike_running_shoes_mid_range": 3509.53,
+        "one_pair_of_men_leather_business_shoes": 2822.32
+      },
+      {
+        "year": 2013,
+        "one_pair_of_jeans_levis_501_or_similar": 2282.98,
+        "one_summer_dress_in_a_chain_store_zara_h_and_m": 2206.67,
+        "one_pair_of_nike_running_shoes_mid_range": 3233.31,
+        "one_pair_of_men_leather_business_shoes": 2448.84
+      },
+      {
+        "year": 2012,
+        "one_pair_of_jeans_levis_501_or_similar": 2366.57,
+        "one_summer_dress_in_a_chain_store_zara_h_and_m": 2063.05,
+        "one_pair_of_nike_running_shoes_mid_range": 3766.63,
+        "one_pair_of_men_leather_business_shoes": 2835.71
+      },
+      {
+        "year": 2011,
+        "one_pair_of_jeans_levis_501_or_similar": 1579.93,
+        "one_summer_dress_in_a_chain_store_zara_h_and_m": 1446.08,
+        "one_pair_of_nike_running_shoes_mid_range": 3205.88,
+        "one_pair_of_men_leather_business_shoes": 2531.53
+      }
+    ]
+  }
+}

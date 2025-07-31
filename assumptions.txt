@@ -1,0 +1,14 @@
+Average rent increase per year: 5%
+
+
+Data sources:
+1. numbeo.com
+2. statista.com
+3. Blume ventures report 2025
+4. https://www.indiabudget.gov.in/economicsurvey/doc/echapter.pdf
+5. OECD Economic Outlook, Volume 2025 Issue 1 (EN)
+6. https://www.statista.com/statistics/271322/inflation-rate-in-india/
+
+
+Todo:
+1. Build daily scrapper for numbeo.com for each city from the list
